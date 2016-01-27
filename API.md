@@ -49,6 +49,7 @@
 
 	remark: { artist: 'Исполнитель', previous: 'Предыдущая' }
 Можно изменить на любые другие на любом языке:
+
 	remark: { artist: 'Выканаўца', previous: 'Папярэдняя' }
 	remark: { artist: 'Виконавець', previous: 'Попередня' }
 	remark: { artist: '<span lang="zh">表演艺术家</span>', previous: '<span lang="zh">前</span>' }
