@@ -1,3 +1,5 @@
 # Настройка экспорта в программе MusicBee
 
+Для MusicBee необходим плагин [Now Playing to External Files](http://musicbee.wikia.com/wiki/Now_Playing_to_External_Files)
+
 ![MusicBee](https://lh3.googleusercontent.com/-5x38-iQKnDw/VrNCTtcu6uI/AAAAAAAAbf8/oSq5ixtXHi8/s1230-Ic42/musicbee.png)
