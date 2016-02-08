@@ -27,12 +27,12 @@
 		previous: '<title>...'
 	}
 ##sunrise
-Результат выполнения функции `sunset` передается в функцию `sunrise`, которая выполняется в момент появления нового кадра. Пример работы:
+Результат выполнения функции `sunset` передается в функцию `sunrise`, которая выполняется в момент появления нового кадра. Пример:
 
 	djShow('container', {
 		sunset: function(data) {
 			alert('Предыдущее содержимое файла NowPlaying.txt:\n' + data.previous);
-			return data.current;
+			**return data.current;**
 		},
 		sunrise: function(current) {
 			alert('Новое содержимое файла NowPlaying.txt:\n' + current);
