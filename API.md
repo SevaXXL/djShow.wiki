@@ -32,7 +32,7 @@
 	djShow('container', {
 		sunset: function(data) {
 			alert('Предыдущее содержимое файла NowPlaying.txt:\n' + data.previous);
-			**return data.current;**
+			return data.current;
 		},
 		sunrise: function(current) {
 			alert('Новое содержимое файла NowPlaying.txt:\n' + current);
