@@ -1,6 +1,8 @@
 При запуске скрипта в файле index.html в него передается идентификатор элемента, в котором будет отображаться информация о треке:
 
 	djShow('container');
+![Копия экрана](https://lh3.googleusercontent.com/-BB8hv6AoqJg/VryyVKxq5tI/AAAAAAAAbgw/CLWFYmTkJF0/s800-Ic42/screen.png)
+
 Информация в контейнер добавляется программой в таком виде (пример):
 
 	<div id="container">
