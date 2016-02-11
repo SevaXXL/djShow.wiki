@@ -5,7 +5,9 @@
 	<div id="container"></div>
 Идентификатор контейнера передается при старте:
 
-	djShow('container');
+	<script>
+		djShow('container');
+	</script>
 ![Копия экрана](https://lh3.googleusercontent.com/-BB8hv6AoqJg/VryyVKxq5tI/AAAAAAAAbgw/CLWFYmTkJF0/s800-Ic42/screen.png)
 
 Информация в контейнер добавляется программой в таком виде (пример):
@@ -17,15 +19,18 @@
 		<h3>(Alberto Podestá)</h3>
 		<p class="previous">Предыдущая: “La capilla blanca” Carlos di Sarli</p>
 	</div>
+## Управление
 Также при запуске можно передать дополнительные параметры, значительно расширив возможности программы:
 
-	djShow('container', {
-		sunset: function(data) {},
-		sunrise: function(param) {},
-		latency: 3000,
-		preload: [],
-		remark: {}
-	});
+	<script>
+		djShow('container', {
+			sunset: function(data) {},
+			sunrise: function(param) {},
+			latency: 3000,
+			preload: [],
+			remark: {}
+		});
+	</script>
 ##sunset
 Функция `sunset` выполняется в самом начале смены кадра. Функция может принимать объект `data` - сообщение от сервера с текущим и предыдущим содержимым файла NowPlaying.txt:
 
