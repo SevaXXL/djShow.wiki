@@ -1,11 +1,13 @@
 # Настройка экспорта в программе Winamp
-Для работы необходим плагин [Now Playing](http://ru.winamp.com/en/node/2261).
-## Настройка плагина
-Для начала необходимо создать файл-шаблон с расширением html в папке Winamp\np_templates\NowPlaying.html. В этом файе разместить строчки:
+Для работы необходим бесплатный плагин [Now Playing](http://ru.winamp.com/en/node/2261) или платный ($5) плагин [Now Playing Winamp Plugin](http://brandon.fuller.name/archives/2007/01/21/17.15.20/).
+
+В платном настроить нужно только XML, указав экспорт в файл NowPlaying.txt в папке проекта и кодировку UTF-8.
+
+В бесплатном плагине настроек чуть больше. Для начала необходимо создать файл-шаблон с расширением html в папке Winamp\np_templates\NowPlaying.html. В этом файе разместить строчки:
 
 	Artist: [np:Artist1]
 	Title: [np:Title1]
-Включаем в настройках Winamp работу плагина с задержкой в 4 секунды:
+Теперь включаем в настройках Winamp работу плагина и задержку в 4 секунды:
 ![Now Playing plugin](https://lh3.googleusercontent.com/-8wxq4_vKfF0/Vr4BEU5_BUI/AAAAAAAAbhs/ixkU4goeB6A/s800-Ic42/winamp1.png)
 
 Указываем поля, которые будем экспортировать:
