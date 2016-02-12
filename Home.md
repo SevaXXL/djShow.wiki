@@ -45,11 +45,11 @@
 
 	djShow('container', {
 		sunset: function(data) {
-			alert('Предыдущее содержимое файла NowPlaying.txt:\n' + data.previous);
+			alert('Предыдущее содержимое файла NowPlaying.txt: ' + data.previous);
 			return data.current;
 		},
 		sunrise: function(current) {
-			alert('Новое содержимое файла NowPlaying.txt:\n' + current);
+			alert('Новое содержимое файла NowPlaying.txt: ' + current);
 		}
 	});
 ## latency
