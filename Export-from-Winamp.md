@@ -1,5 +1,5 @@
 # Настройка экспорта в программе Winamp
-Для Winamp необходим бесплатный плагин [Now Playing](http://ru.winamp.com/en/node/2261) или платный плагин [Now Playing Winamp Plugin](http://brandon.fuller.name/archives/2007/01/21/17.15.20/) ($5).
+Для Winamp необходим бесплатный плагин [Now Playing](http://ru.winamp.com/en/node/2261) или платный [Now Playing: A Winamp Plugin](http://brandon.fuller.name/archives/2007/01/21/17.15.20/) ($5).
 
 В платном настроить нужно только XML, указав экспорт в файл NowPlaying.txt в папке проекта и кодировку UTF-8.
 
