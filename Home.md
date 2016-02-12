@@ -12,7 +12,7 @@
 	</script>
 ![Копия экрана](https://lh3.googleusercontent.com/-BB8hv6AoqJg/VryyVKxq5tI/AAAAAAAAbgw/CLWFYmTkJF0/s800-Ic42/screen.png)
 
-Программа добавляет информацию в контейнер в таком виде (пример):
+Программа добавляет информацию в контейнер с такими тегами:
 
 	<div id="container">
 		<h2>Nada</h2>
