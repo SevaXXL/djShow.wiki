@@ -1,5 +1,5 @@
-# Winamp
-Необходим плагин [Now Playing](http://ru.winamp.com/en/node/2261).
+# Настройка экспорта в программе Winamp
+Для работы необходим плагин [Now Playing](http://ru.winamp.com/en/node/2261).
 ## Настройка плагина
 Для начала необходимо создать файл-шаблон с расширением html в папке Winamp\np_templates\NowPlaying.html. В этом файе разместить строчки:
 
