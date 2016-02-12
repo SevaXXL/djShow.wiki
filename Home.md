@@ -70,4 +70,7 @@
 	remark: { artist: 'Виконавець:', previous: 'Попередня:' }
 или
 
-	remark: { artist: '<span lang="zh">演员</span>', previous: '<span lang="zh">前</span>' }
+	remark: {
+		artist: '<span lang="zh">演员</span>',
+		previous: '<span lang="zh">前</span>'
+	}
