@@ -1,4 +1,4 @@
-# Настройка экспорта в пограмме Aimp
+# Настройка экспорта в программе Aimp
 
 Для Aimp необходим плагин [Current track info to file](http://www.aimp.ru/index.php?do=catalog&rec_id=358). Строка шаблона в настройках плагина:
 
