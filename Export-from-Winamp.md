@@ -5,8 +5,7 @@
 
 В бесплатном плагине настроек чуть больше. Для начала необходимо создать файл-шаблон с расширением html в папке `Winamp\np_templates\NowPlaying.html`. В этом файле разместить строчки:
 
-	Artist: [np:Artist1]
-	Title: [np:Title1]
+	<artist>[np:Artist1]</artist><title>[np:Title1]</title><genre>[np:Genre1]</genre><year>[np:Year1]</year>
 Включить в настройках Winamp работу плагина:
 ![Now Playing plugin](https://lh3.googleusercontent.com/-8wxq4_vKfF0/Vr4BEU5_BUI/AAAAAAAAbhs/ixkU4goeB6A/s800-Ic42/winamp1.png)
 
@@ -21,4 +20,4 @@
 
 Так как плагин работает в кодировке отличной от используемой в djShow, при старте сервера нужно указать имя дополнительного модуля. Сам модуль настроить на работу с новым экспортным файлом.
 
-	node.exe server.js decode
+	node.exe server.js scripts/decode
