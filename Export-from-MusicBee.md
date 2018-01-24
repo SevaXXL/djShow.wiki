@@ -1,6 +1,6 @@
 # Настройка экспорта в программе MusicBee
 
-Для MusicBee необходим плагин [Now Playing to External Files](http://musicbee.wikia.com/wiki/Now_Playing_to_External_Files)
+Для MusicBee необходим плагин [Now Playing to External Files](https://getmusicbee.com/addons/plugins/47/now-playing-to-external-files/)
 
 Формат экспорта: `<title>Название</title><artist>Исполнитель</artist>`
 
