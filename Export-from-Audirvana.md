@@ -1,0 +1,1 @@
+Поместить скрипт [audirvana.js.scpt] в папку `modules` и перезапустить djShow.
