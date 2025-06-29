@@ -1,1 +1,0 @@
-Поместить скрипт [embrace.js.scpt] в папку `modules` и перезапустить djShow.
