@@ -1,3 +1,3 @@
 # Настройка экспорта в программе Traktor
 
-Скачайте файл [traktor.zip](https://github.com/SevaXXL/djShow/tree/master/src/plugins), распакуйте и поместите в папку `C:\Program Files\Native Instruments\Traktor Pro 3\Resources64\qml\CSI` в Windows или `/Applications/Native Instruments/Traktor Pro 3/Traktor.app/Contents/Resources/qml/CSI` на Mac. Далее нужно открыть Traktor и выбрать контроллер D2: Traktor > Settings > Controller Manager > Выбрать D2 из раскрывающегося меню.
+Скачайте файл [traktor.zip](https://github.com/SevaXXL/djShow/tree/master/plugins), распакуйте и поместите в папку `C:\Program Files\Native Instruments\Traktor Pro 3\Resources64\qml\CSI` в Windows или `/Applications/Native Instruments/Traktor Pro 3/Traktor.app/Contents/Resources/qml/CSI` на Mac. Далее нужно открыть Traktor и выбрать контроллер D2: Traktor > Settings > Controller Manager > Выбрать D2 из раскрывающегося меню.
