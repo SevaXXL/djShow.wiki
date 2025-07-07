@@ -1,4 +1,7 @@
 # Настройка экспорта в программе Winamp
+
+UPD Для Winamp необходим плагин [WinampNowPlayingToFile](https://github.com/Aldaviva/WinampNowPlayingToFile)
+
 Для Winamp необходим плагин [Now Playing](http://ru.winamp.com/en/node/2261) Для начала необходимо создать файл-шаблон с расширением html в папке `Winamp\np_templates\NowPlaying.html`. В этом файле разместить строчки:
 
 	<artist>[np:Artist1]</artist>
