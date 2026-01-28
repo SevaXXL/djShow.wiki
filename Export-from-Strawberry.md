@@ -1,0 +1,1 @@
+Для Linux: в папке проекта необходимо создать папку `modules`, если ее нет, и скопировать туда файл [strawberry.py](https://github.com/SevaXXL/djShow/tree/master/modules/linux).
